@@ -1,0 +1,4 @@
+432,vijay,20,ece
+433,karthik sai,21,ece
+434,Datta,22,ece
+411,Tarun,21,ece
